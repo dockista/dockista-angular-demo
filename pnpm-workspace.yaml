@@ -1,0 +1,8 @@
+packages: []
+onlyBuiltDependencies:
+  - esbuild
+# They come with the Angular compiler and work without their install scripts.
+ignoredBuiltDependencies:
+  - '@parcel/watcher'
+  - lmdb
+  - msgpackr-extract
